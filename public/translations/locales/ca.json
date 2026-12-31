@@ -53,5 +53,15 @@
         "answer": "I tant! No cal ser persa ni completar els 40 dies. Tria les tradicions que t’agradin i fes servir el que tinguis a casa."
       }
     ]
+  },
+  "links": {
+    "wikipedia": {
+      "name": "Viquipèdia",
+      "phrase": "Més informació a la Viquipèdia"
+    },
+    "youtube": {
+      "name": "YouTube",
+      "phrase": "Mira-ho a YouTube"
+    }
   }
 }

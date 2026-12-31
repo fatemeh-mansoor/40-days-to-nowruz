@@ -6,6 +6,7 @@ Task lists for the 40 days leading up to Nowruz. Each task list has a main file 
 
 ```
 translations/task-lists/
+├── index.json                        # Lists shown on the site
 └── task-list-name/
     ├── task-list-name.json          # Main file
     └── translations/                 # Optional translations
@@ -51,6 +52,21 @@ translations/task-lists/
 }
 ```
 
+## Optional: Day Subtitle
+
+A day can have a `subtitle`, shown on its own line under the title. The movie list uses it for the Persian film title. Text direction is detected automatically.
+
+## Optional: Newcomer Introduction
+
+Every list shows the general "New to Nowruz?" box. To replace it for one list, add `newcomer` to the list's main file (for its main language) and to each translation file:
+
+```json
+"newcomer": {
+  "title": "New to this topic? Start here",
+  "items": [{ "question": "A question?", "answer": "A short answer." }]
+}
+```
+
 ## How It Works
 
 1. App loads the main file
@@ -76,7 +92,10 @@ To create a new task list:
 2. Create the main JSON file with your content in your language
 3. Set `mainLanguage` to your language code
 4. Optionally add a `translations/` folder with other languages
-5. Submit a pull request!
+5. Add the list to `index.json`, with the folder name as `id`, its page address as `path`, and its menu name in each language
+6. Copy `movies/index.html` to a folder named after that address, set `data-task-list` to the `id`, and update the title and descriptions
+7. Add the new page to `input` in `vite.config.ts`
+8. Submit a pull request!
 
 ## Questions?
 

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "traditional-spring-cleaning",
+    "path": "/",
+    "names": {
+      "en": "Traditional Spring Cleaning Tasks",
+      "fa": "خانه‌تکانی نوروزی",
+      "es": "Limpieza de primavera tradicional",
+      "ca": "Neteja de primavera tradicional"
+    }
+  },
+  {
+    "id": "persian-movies-and-culture",
+    "path": "/movies/",
+    "names": {
+      "en": "Persian Movies & Culture",
+      "es": "Cine y cultura persa",
+      "ca": "Cinema i cultura persa",
+      "fa": "سینما و فرهنگ ایران"
+    }
+  }
+]

@@ -1,0 +1,257 @@
+{
+  "id": "persian-movies-and-culture",
+  "name": "Persian Movies & Culture 🎬",
+  "description": "Discover Iran through 20 films and 20 short stories about its culture. One day brings a film, and the next day explains something behind it. You don't need to watch everything: pick the films you like and enjoy the facts on their own.",
+  "mainLanguage": "en",
+  "newcomer": {
+    "title": "New to Persian cinema? Start here",
+    "items": [
+      {
+        "question": "How does it work?",
+        "answer": "Odd days suggest a film and even days share a fact about it. The facts don't give away the endings."
+      },
+      {
+        "question": "Which film should I start with?",
+        "answer": "Children of Heaven if you want something warm, A Separation if you want something tense, or Offside if you want to laugh."
+      },
+      {
+        "question": "Where can I watch them?",
+        "answer": "It depends on your country. Search for the English title on your streaming services, or ask your local library. Choose the original audio with subtitles."
+      },
+      {
+        "question": "Can children watch too?",
+        "answer": "Children of Heaven, Where Is the Friend's House? and The White Balloon are gentle choices. Please check the age rating of the others first."
+      },
+      {
+        "question": "Why do some films feel slow?",
+        "answer": "Many Iranian directors leave space for small moments and open endings. Give it 20 minutes, and let the story come to you."
+      },
+      {
+        "question": "What does this have to do with Nowruz?",
+        "answer": "The countdown ends at the Persian New Year, and the last films take you there: a fire festival, a house full of guests and a goldfish."
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "🎬 Children of Heaven (1997)",
+      "subtitle": "بچه‌های آسمان",
+      "description": "Directed by Majid Majidi. A boy loses his little sister's only pair of shoes, so the two secretly share his. A warm first film for all ages. https://en.wikipedia.org/wiki/Children_of_Heaven_(1997_film) · https://www.filmaffinity.com/en/film291595.html"
+    },
+    {
+      "day": 2,
+      "title": "💡 Small Stories, Big Hearts",
+      "description": "Children of Heaven was the first Iranian film nominated for the Oscar for best foreign language film. Many loved Iranian films follow a child with one simple problem, and quietly show a whole society around them."
+    },
+    {
+      "day": 3,
+      "title": "🎬 Where Is the Friend's House? (1987)",
+      "subtitle": "خانه دوست کجاست",
+      "description": "Directed by Abbas Kiarostami. A schoolboy takes his classmate's notebook home by mistake and sets off to return it, so his friend won't be punished. https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F · https://www.filmaffinity.com/en/film701952.html"
+    },
+    {
+      "day": 4,
+      "title": "💡 A Country That Loves Poetry",
+      "description": "The title “Where Is the Friend's House?” comes from a poem by Sohrab Sepehri, a modern Iranian poet and painter. Poetry is part of daily life in Iran: many people know verses by heart and read Hafez together at Nowruz."
+    },
+    {
+      "day": 5,
+      "title": "🎬 The Color of Paradise (1999)",
+      "subtitle": "رنگ خدا",
+      "description": "Directed by Majid Majidi. A blind boy comes home from his school in Tehran to a village in the green north, where he knows the world by touch and sound. Beautiful, with some sad moments. https://en.wikipedia.org/wiki/The_Color_of_Paradise · https://www.filmaffinity.com/en/film402718.html"
+    },
+    {
+      "day": 6,
+      "title": "💡 Iran Is Not All Desert",
+      "description": "Northern Iran has misty green forests between the mountains and the Caspian Sea. They are called the Hyrcanian forests, and they became a UNESCO World Heritage Site in 2019. https://en.wikipedia.org/wiki/Hyrcanian_forests"
+    },
+    {
+      "day": 7,
+      "title": "🎬 Gabbeh (1996)",
+      "subtitle": "گبه",
+      "description": "Directed by Mohsen Makhmalbaf. An old couple washes a rug in a stream, and the young woman woven into it appears and tells her love story. Slow, colourful and dreamlike. https://en.wikipedia.org/wiki/Gabbeh_(film) · https://www.filmaffinity.com/en/film678155.html"
+    },
+    {
+      "day": 8,
+      "title": "💡 Rugs That Tell Stories",
+      "description": "A gabbeh is a thick, simple handmade rug, woven by Qashqai women and other nomadic groups in southwest Iran. The carpet-weaving skills of Fars and Kashan are on UNESCO's list of living heritage. https://en.wikipedia.org/wiki/Persian_carpet"
+    },
+    {
+      "day": 9,
+      "title": "🎬 The Cow (1969)",
+      "subtitle": "گاو",
+      "description": "Directed by Dariush Mehrjui. A villager loves his cow more than anything. When it dies while he is away, his neighbours are afraid to tell him the truth. Black and white, and unforgettable. https://en.wikipedia.org/wiki/The_Cow_(1969_film) · https://www.filmaffinity.com/en/film229723.html"
+    },
+    {
+      "day": 10,
+      "title": "💡 The Iranian New Wave",
+      "description": "Some critics call The Cow the first film of the Iranian New Wave, when directors turned to quiet, realistic and poetic stories. It was smuggled out of the country and won a critics' prize at Venice in 1971."
+    },
+    {
+      "day": 11,
+      "title": "🎬 Persepolis (2007)",
+      "subtitle": "پرسپولیس",
+      "description": "Directed by Marjane Satrapi and Vincent Paronnaud. An animated film about a rebellious girl growing up in Tehran during the revolution, based on Satrapi's own life. Made in France, in French. https://en.wikipedia.org/wiki/Persepolis_(film) · https://www.filmaffinity.com/en/film144674.html"
+    },
+    {
+      "day": 12,
+      "title": "💡 The Real Persepolis",
+      "description": "Persepolis was the ceremonial capital of the Persian Empire about 2,500 years ago. Iranians call it Takht-e Jamshid, “the throne of Jamshid”, after the mythical king who is said to have started Nowruz. Its ruins still stand near Shiraz. https://en.wikipedia.org/wiki/Persepolis"
+    },
+    {
+      "day": 13,
+      "title": "🎬 A Separation (2011)",
+      "subtitle": "جدایی نادر از سیمین",
+      "description": "Directed by Asghar Farhadi. A couple in Tehran disagrees about leaving the country, and one small argument grows into a crisis for two families. As gripping as a thriller. https://en.wikipedia.org/wiki/A_Separation · https://www.filmaffinity.com/en/film291694.html"
+    },
+    {
+      "day": 14,
+      "title": "💡 An Oscar and a Surname",
+      "description": "A Separation was the first Iranian film to win an Oscar. Its Persian title means “The Separation of Nader from Simin”. A detail that surprises many people: women in Iran traditionally keep their own surname when they marry."
+    },
+    {
+      "day": 15,
+      "title": "🎬 The Runner (1984)",
+      "subtitle": "دونده",
+      "description": "Directed by Amir Naderi. A boy living alone in a southern port city collects bottles, learns to read and never stops running. Inspired by the director's own childhood. https://en.wikipedia.org/wiki/The_Runner_(1984_film) · https://www.filmaffinity.com/en/film442369.html"
+    },
+    {
+      "day": 16,
+      "title": "💡 Kanoon, a School for Imagination",
+      "description": "Founded in 1965, Kanoon is an Iranian institute that makes books, libraries and films for children and teenagers. Amir Naderi and Abbas Kiarostami both worked there before they were famous around the world."
+    },
+    {
+      "day": 17,
+      "title": "🎬 Offside (2006)",
+      "subtitle": "آفساید",
+      "description": "Directed by Jafar Panahi. A group of girls dress as boys to sneak into a World Cup qualifying match, and get caught. Funny, fast and brave. https://en.wikipedia.org/wiki/Offside_(2006_Iranian_film) · https://www.filmaffinity.com/en/film234306.html"
+    },
+    {
+      "day": 18,
+      "title": "💡 Football and the Women Who Love It",
+      "description": "Jafar Panahi got the idea for Offside from his daughter, who went to a match even though women were kept out. In October 2019, thousands of women watched Iran play at Tehran's Azadi Stadium, after almost 40 years."
+    },
+    {
+      "day": 19,
+      "title": "🎬 The Wind Will Carry Us (1999)",
+      "subtitle": "باد ما را خواهد برد",
+      "description": "Directed by Abbas Kiarostami. A man from the city arrives in a remote Kurdish village and won't say why. A slow, funny and beautiful film about waiting. https://en.wikipedia.org/wiki/The_Wind_Will_Carry_Us · https://www.filmaffinity.com/en/film823851.html"
+    },
+    {
+      "day": 20,
+      "title": "💡 Forugh Farrokhzad",
+      "description": "The title “The Wind Will Carry Us” comes from a poem by Forugh Farrokhzad (1934–1967). She wrote openly about love and life as a woman, and is one of Iran's most important modern poets. https://en.wikipedia.org/wiki/Forugh_Farrokhzad"
+    },
+    {
+      "day": 21,
+      "title": "🎬 Close-Up (1990)",
+      "subtitle": "کلوزآپ، نمای نزدیک",
+      "description": "Directed by Abbas Kiarostami. A film lover pretends to be a famous director and fools a family. It really happened, and the real people play themselves. https://en.wikipedia.org/wiki/Close-Up_(1990_film) · https://www.filmaffinity.com/en/film301886.html"
+    },
+    {
+      "day": 22,
+      "title": "💡 Real or Acted?",
+      "description": "Mixing real life and fiction is a favourite idea in Iranian cinema. In Close-Up, the people from the true story act out their own past. Gabbeh, from day 7, began as a documentary and turned into a fairy tale."
+    },
+    {
+      "day": 23,
+      "title": "🎬 About Elly (2009)",
+      "subtitle": "درباره الی",
+      "description": "Directed by Asghar Farhadi. Old friends spend a holiday weekend by the Caspian Sea. Then one guest disappears, and small lies become big ones. https://en.wikipedia.org/wiki/About_Elly · https://www.filmaffinity.com/en/film964449.html"
+    },
+    {
+      "day": 24,
+      "title": "💡 Taarof: The Art of Being Polite",
+      "description": "Taarof is Iranian politeness: a host insists, a guest refuses, and this can go back and forth about three times before anyone says what they really want. If an Iranian friend offers you something, a gentle “no” first is normal. https://en.wikipedia.org/wiki/Taarof"
+    },
+    {
+      "day": 25,
+      "title": "🎬 A Time for Drunken Horses (2000)",
+      "subtitle": "زمانی برای مستی اسب‌ها",
+      "description": "Directed by Bahman Ghobadi. Orphaned Kurdish children in the snowy mountains work to pay for their brother's operation. Powerful and sad; not for young children. https://en.wikipedia.org/wiki/A_Time_for_Drunken_Horses · https://www.filmaffinity.com/en/film810594.html"
+    },
+    {
+      "day": 26,
+      "title": "💡 Many Languages, One Country",
+      "description": "This film is in Kurdish, one of many languages spoken in Iran. The official language is Persian, also called Farsi. It belongs to the same large family as English and Spanish: mother is “mādar”, and brother is “barādar”. https://en.wikipedia.org/wiki/Persian_language"
+    },
+    {
+      "day": 27,
+      "title": "🎬 Downpour (1972)",
+      "subtitle": "رگبار",
+      "description": "Directed by Bahram Beyzaie. A shy new teacher falls in love in a poor Tehran neighbourhood where everyone is watching. Funny, romantic and full of energy. https://en.wikipedia.org/wiki/Downpour_(film) · https://www.filmaffinity.com/en/film317581.html"
+    },
+    {
+      "day": 28,
+      "title": "💡 Saved from One Last Copy",
+      "description": "Only one print of Downpour was known to survive. In 2011 it was carefully restored with the director's help, through Martin Scorsese's World Cinema project, so people can see it again today."
+    },
+    {
+      "day": 29,
+      "title": "🎬 Chess of the Wind (1976)",
+      "subtitle": "شطرنج باد",
+      "description": "Directed by Mohammad Reza Aslani. A family fights over an inheritance in a dark, candlelit mansion. An elegant gothic mystery for adults. https://en.wikipedia.org/wiki/Chess_of_the_Wind · https://www.filmaffinity.com/en/film310081.html"
+    },
+    {
+      "day": 30,
+      "title": "💡 Found in a Junk Shop",
+      "description": "Chess of the Wind was banned and believed lost for decades. In 2014 the director's children found the film cans in a Tehran junk shop, where they were being sold as decoration. The restored film came out in 2020."
+    },
+    {
+      "day": 31,
+      "title": "🎬 Hit the Road (2021)",
+      "subtitle": "جاده خاکی",
+      "description": "Directed by Panah Panahi. A family drives across Iran with a sick dog and a very loud little boy, while the parents hide the reason for the trip. Funny and heartbreaking. https://en.wikipedia.org/wiki/Hit_the_Road_(2021_film) · https://www.filmaffinity.com/en/film510672.html"
+    },
+    {
+      "day": 32,
+      "title": "💡 Songs for the Car",
+      "description": "Old Persian pop songs play all through Hit the Road, by singers such as Delkash, Hayedeh and Ebi. Look for one of them online today and let it play while you do something at home. 🎶"
+    },
+    {
+      "day": 33,
+      "title": "🎬 My Favourite Cake (2024)",
+      "subtitle": "کیک محبوب من",
+      "description": "Directed by Maryam Moghaddam and Behtash Sanaeeha. A 70-year-old widow in Tehran decides to look for love again and invites a man home for one evening. Tender, funny and sad; for adults. https://en.wikipedia.org/wiki/My_Favourite_Cake · https://www.filmaffinity.com/en/film155898.html"
+    },
+    {
+      "day": 34,
+      "title": "💡 An Empty Seat in Berlin",
+      "description": "The directors of My Favourite Cake were banned from travelling, so they missed their own premiere at the Berlin film festival in 2024. Making honest films in Iran can take real courage."
+    },
+    {
+      "day": 35,
+      "title": "🎬 Fireworks Wednesday (2006)",
+      "subtitle": "چهارشنبه‌سوری",
+      "description": "Directed by Asghar Farhadi. A young bride-to-be takes a one-day cleaning job and lands in the middle of a couple's fight, as fireworks explode all over Tehran just before Nowruz. https://en.wikipedia.org/wiki/Fireworks_Wednesday · https://www.filmaffinity.com/en/film499757.html"
+    },
+    {
+      "day": 36,
+      "title": "💡 Jumping over Fire",
+      "description": "Chaharshanbe Suri is the fire festival on the evening before the last Wednesday of the year. People jump over small fires and say “sorkhi-ye to az man, zardi-ye man az to”: give me your red glow, take away my paleness. 🔥 https://en.wikipedia.org/wiki/Chaharshanbe_Suri"
+    },
+    {
+      "day": 37,
+      "title": "🎬 Mum's Guest (2004)",
+      "subtitle": "مهمان مامان",
+      "description": "Directed by Dariush Mehrjui. Unexpected guests arrive and there is nothing to eat, so the whole neighbourhood helps to make a feast. A family comedy; one side story is about drug addiction. https://en.wikipedia.org/wiki/Mum%27s_Guest · https://www.filmaffinity.com/en/film110920.html"
+    },
+    {
+      "day": 38,
+      "title": "💡 The Guest Comes First",
+      "description": "Hospitality matters a lot in Iran, and at Nowruz families visit each other for days. Tea, fruit, sweets and nuts are always ready. Today, invite someone for tea and offer them more than they can eat. 🍵"
+    },
+    {
+      "day": 39,
+      "title": "🎬 The White Balloon (1995)",
+      "subtitle": "بادکنک سفید",
+      "description": "Directed by Jafar Panahi. In the last hours before Nowruz, a determined little girl goes out to buy a goldfish and loses her money on the way. The perfect film for New Year's Eve. https://en.wikipedia.org/wiki/The_White_Balloon · https://www.filmaffinity.com/en/film894655.html"
+    },
+    {
+      "day": 40,
+      "title": "💡 The Goldfish on the Table",
+      "description": "Many families put a goldfish on the Haft-Sin table as a sign of life. Its origin is debated, and some people now skip it because so many fish suffer. A painted or ceramic fish is a kind alternative. Nowruz Piruz! 🌸"
+    }
+  ]
+}

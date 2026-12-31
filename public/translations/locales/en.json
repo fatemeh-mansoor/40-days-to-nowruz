@@ -52,5 +52,15 @@
         "answer": "Yes! You don’t need to be Persian or do all 40 days. Pick the traditions you like and use what you have at home."
       }
     ]
+  },
+  "links": {
+    "wikipedia": {
+      "name": "Wikipedia",
+      "phrase": "Read more on Wikipedia"
+    },
+    "youtube": {
+      "name": "YouTube",
+      "phrase": "Watch on YouTube"
+    }
   }
 }

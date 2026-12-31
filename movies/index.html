@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-task-list="persian-movies-and-culture">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/hyacinth.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Persian Movies &amp; Culture - 20 Films for Nowruz</title>
+    <meta name="description" content="Discover Iran through 20 films and 20 short stories about its culture, one a day until Nowruz, the Persian New Year. Available in English, Spanish, Catalan and Farsi." />
+    <meta name="keywords" content="Iranian films, Persian movies, Iranian cinema, Persian culture, Nowruz, Abbas Kiarostami, Asghar Farhadi, سینمای ایران" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Persian Movies &amp; Culture - 20 Films for Nowruz" />
+    <meta property="og:description" content="Discover Iran through 20 films and 20 short stories about its culture, one a day until Nowruz, the Persian New Year. Available in English, Spanish, Catalan and Farsi." />
+    <meta property="og:image" content="/hyacinth.svg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Persian Movies &amp; Culture - 20 Films for Nowruz" />
+    <meta property="twitter:description" content="Discover Iran through 20 films and 20 short stories about its culture, one a day until Nowruz, the Persian New Year. Available in English, Spanish, Catalan and Farsi." />
+    <meta property="twitter:image" content="/hyacinth.svg" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#22c55e" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Nowruz Countdown" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('Service Worker registered:', reg.scope))
+            .catch(err => console.log('Service Worker registration failed:', err));
+        });
+      }
+    </script>
+  </body>
+</html>

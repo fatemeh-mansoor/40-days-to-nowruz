@@ -1,0 +1,235 @@
+{
+  "name": "Cine y cultura persa 🎬",
+  "description": "Descubre Irán a través de 20 películas y 20 pequeñas historias sobre su cultura. Un día te proponemos una película y al día siguiente te contamos algo sobre ella. No hace falta verlo todo: elige las películas que te gusten y disfruta de las curiosidades por sí solas.",
+  "newcomer": {
+    "title": "¿No conoces el cine persa? Empieza aquí",
+    "items": [
+      {
+        "question": "¿Cómo funciona?",
+        "answer": "Los días impares proponen una película y los pares cuentan una curiosidad relacionada con ella. Las curiosidades no revelan el final."
+      },
+      {
+        "question": "¿Con qué película empiezo?",
+        "answer": "Con Niños del cielo si buscas ternura, con Nader y Simin, una separación si prefieres tensión, o con Offside si quieres reírte."
+      },
+      {
+        "question": "¿Dónde puedo verlas?",
+        "answer": "Depende del país. Busca el título en tus plataformas o pregunta en tu biblioteca. Si no aparece, prueba con el título en inglés. Elige la versión original con subtítulos."
+      },
+      {
+        "question": "¿Son para niños?",
+        "answer": "Niños del cielo, ¿Dónde está la casa de mi amigo? y El globo blanco son buenas opciones. Consulta antes la edad recomendada de las demás."
+      },
+      {
+        "question": "¿Por qué algunas parecen lentas?",
+        "answer": "Muchos cineastas iraníes dejan espacio para los pequeños momentos y los finales abiertos. Dales 20 minutos y deja que la historia venga a ti."
+      },
+      {
+        "question": "¿Qué tiene que ver con el Nowruz?",
+        "answer": "La cuenta atrás termina en el Año Nuevo persa, y las últimas películas te llevan hasta allí: una fiesta del fuego, una casa llena de invitados y un pez de colores."
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "🎬 Niños del cielo (1997)",
+      "description": "Dirigida por Majid Majidi. Un niño pierde el único par de zapatos de su hermana pequeña, y los dos comparten en secreto los de él. Una primera película llena de ternura, para todas las edades. https://es.wikipedia.org/wiki/Bacheha-Ye_aseman · https://www.filmaffinity.com/es/film291595.html"
+    },
+    {
+      "day": 2,
+      "title": "💡 Historias pequeñas, corazones grandes",
+      "description": "Niños del cielo fue la primera película iraní nominada al Óscar a la mejor película de habla no inglesa. Muchas películas iraníes muy queridas siguen a un niño con un problema sencillo y muestran, sin alzar la voz, toda la sociedad que lo rodea."
+    },
+    {
+      "day": 3,
+      "title": "🎬 ¿Dónde está la casa de mi amigo? (1987)",
+      "description": "Dirigida por Abbas Kiarostami. Un escolar se lleva a casa por error el cuaderno de un compañero y sale a devolvérselo para que no lo castiguen. https://es.wikipedia.org/wiki/%C2%BFD%C3%B3nde_est%C3%A1_la_casa_de_mi_amigo%3F · https://www.filmaffinity.com/es/film701952.html"
+    },
+    {
+      "day": 4,
+      "title": "💡 Un país que ama la poesía",
+      "description": "El título «¿Dónde está la casa de mi amigo?» procede de un poema de Sohrab Sepehri, poeta y pintor iraní moderno. La poesía forma parte de la vida cotidiana en Irán: mucha gente sabe versos de memoria y lee a Hafez en compañía durante el Nowruz."
+    },
+    {
+      "day": 5,
+      "title": "🎬 El color del paraíso (1999)",
+      "description": "Dirigida por Majid Majidi. Un niño ciego vuelve de su escuela de Teherán a un pueblo del norte verde, donde conoce el mundo con el tacto y el oído. Muy bella, con algunos momentos tristes. https://es.wikipedia.org/wiki/El_color_del_para%C3%ADso · https://www.filmaffinity.com/es/film402718.html"
+    },
+    {
+      "day": 6,
+      "title": "💡 Irán no es todo desierto",
+      "description": "El norte de Irán tiene bosques verdes y brumosos entre las montañas y el mar Caspio. Se llaman bosques hircanos y son Patrimonio Mundial de la UNESCO desde 2019. https://es.wikipedia.org/wiki/Bosque_mixto_hircano_del_Caspio"
+    },
+    {
+      "day": 7,
+      "title": "🎬 Gabbeh (1996)",
+      "description": "Dirigida por Mohsen Makhmalbaf. Una pareja de ancianos lava una alfombra en un arroyo, y la joven tejida en ella aparece y les cuenta su historia de amor. Pausada, llena de color y como un sueño. https://es.wikipedia.org/wiki/Gabbeh_(pel%C3%ADcula) · https://www.filmaffinity.com/es/film678155.html"
+    },
+    {
+      "day": 8,
+      "title": "💡 Alfombras que cuentan historias",
+      "description": "Un gabbeh es una alfombra gruesa y sencilla, tejida a mano por mujeres qashqai y de otros grupos nómadas del suroeste de Irán. El arte de tejer alfombras de Fars y de Kashan forma parte del patrimonio cultural inmaterial de la UNESCO. https://es.wikipedia.org/wiki/Alfombra_persa"
+    },
+    {
+      "day": 9,
+      "title": "🎬 La vaca (1969)",
+      "description": "Dirigida por Dariush Mehrjui. Un campesino quiere a su vaca más que a nada. Cuando el animal muere en su ausencia, los vecinos no se atreven a contarle la verdad. En blanco y negro, e inolvidable. https://es.wikipedia.org/wiki/La_vaca · https://www.filmaffinity.com/es/film229723.html"
+    },
+    {
+      "day": 10,
+      "title": "💡 La Nueva Ola iraní",
+      "description": "Para algunos críticos, La vaca es la primera película de la Nueva Ola iraní, cuando los cineastas apostaron por historias sobrias, realistas y poéticas. Salió del país de contrabando y ganó un premio de la crítica en Venecia en 1971."
+    },
+    {
+      "day": 11,
+      "title": "🎬 Persépolis (2007)",
+      "description": "Dirigida por Marjane Satrapi y Vincent Paronnaud. Película de animación sobre una niña rebelde que crece en Teherán durante la revolución, basada en la vida de la propia Satrapi. Se hizo en Francia y en francés. https://es.wikipedia.org/wiki/Pers%C3%A9polis_(pel%C3%ADcula) · https://www.filmaffinity.com/es/film144674.html"
+    },
+    {
+      "day": 12,
+      "title": "💡 La verdadera Persépolis",
+      "description": "Persépolis fue la capital ceremonial del Imperio persa hace unos 2500 años. En Irán la llaman Tajt-e Yamshid, «el trono de Yamshid», por el rey mítico que, según la leyenda, creó el Nowruz. Sus ruinas siguen en pie cerca de Shiraz. https://es.wikipedia.org/wiki/Pers%C3%A9polis"
+    },
+    {
+      "day": 13,
+      "title": "🎬 Nader y Simin, una separación (2011)",
+      "description": "Dirigida por Asghar Farhadi. Una pareja de Teherán no se pone de acuerdo sobre si dejar el país, y una pequeña discusión acaba en una crisis para dos familias. Atrapa como un thriller. https://es.wikipedia.org/wiki/Yoda%C3%AD-e_Nader_az_Sim%C3%ADn · https://www.filmaffinity.com/es/film291694.html"
+    },
+    {
+      "day": 14,
+      "title": "💡 Un Óscar y un apellido",
+      "description": "Nader y Simin, una separación fue la primera película iraní que ganó un Óscar. Su título persa significa «La separación de Nader y Simin». Y un detalle que en muchos países sorprende: en Irán, como en España, las mujeres conservan tradicionalmente su apellido al casarse."
+    },
+    {
+      "day": 15,
+      "title": "🎬 The Runner (1984)",
+      "description": "Dirigida por Amir Naderi. Un niño que vive solo en una ciudad portuaria del sur recoge botellas, aprende a leer y nunca deja de correr. Inspirada en la infancia del director. https://en.wikipedia.org/wiki/The_Runner_(1984_film) · https://www.filmaffinity.com/es/film442369.html"
+    },
+    {
+      "day": 16,
+      "title": "💡 Kanoon, una escuela de imaginación",
+      "description": "Kanoon, fundado en 1965, es un instituto iraní que crea libros, bibliotecas y películas para niños y adolescentes. Amir Naderi y Abbas Kiarostami trabajaron allí antes de ser conocidos en todo el mundo."
+    },
+    {
+      "day": 17,
+      "title": "🎬 Offside (2006)",
+      "description": "Dirigida por Jafar Panahi. Un grupo de chicas se viste de chico para colarse en un partido de clasificación para el Mundial, y las descubren. Divertida, ágil y valiente. https://es.wikipedia.org/wiki/Offside_(pel%C3%ADcula) · https://www.filmaffinity.com/es/film234306.html"
+    },
+    {
+      "day": 18,
+      "title": "💡 El fútbol y las mujeres que lo aman",
+      "description": "A Jafar Panahi se le ocurrió Offside gracias a su hija, que fue a un partido aunque no se permitía la entrada a las mujeres. En octubre de 2019, miles de mujeres vieron jugar a Irán en el estadio Azadi de Teherán, después de casi 40 años."
+    },
+    {
+      "day": 19,
+      "title": "🎬 El viento nos llevará (1999)",
+      "description": "Dirigida por Abbas Kiarostami. Un hombre de ciudad llega a un remoto pueblo kurdo y no quiere decir por qué. Una película pausada, divertida y hermosa sobre la espera. https://es.wikipedia.org/wiki/El_viento_nos_llevar%C3%A1 · https://www.filmaffinity.com/es/film823851.html"
+    },
+    {
+      "day": 20,
+      "title": "💡 Forugh Farrojzad",
+      "description": "El título «El viento nos llevará» procede de un poema de Forugh Farrojzad (1934-1967). Escribió abiertamente sobre el amor y la vida desde su mirada de mujer, y es una de las voces más importantes de la poesía iraní moderna. https://es.wikipedia.org/wiki/Forugh_Farrojzad"
+    },
+    {
+      "day": 21,
+      "title": "🎬 Close-Up (1990)",
+      "description": "Dirigida por Abbas Kiarostami. Un amante del cine se hace pasar por un director famoso y engaña a una familia. Ocurrió de verdad, y las personas reales se interpretan a sí mismas. https://es.wikipedia.org/wiki/Close-Up · https://www.filmaffinity.com/es/film301886.html"
+    },
+    {
+      "day": 22,
+      "title": "💡 ¿Real o interpretado?",
+      "description": "Mezclar la vida real y la ficción es una idea muy querida en el cine iraní. En Close-Up, los protagonistas de la historia real representan su propio pasado. Gabbeh, la película del día 7, empezó como documental y se convirtió en un cuento."
+    },
+    {
+      "day": 23,
+      "title": "🎬 A propósito de Elly (2009)",
+      "description": "Dirigida por Asghar Farhadi. Unos viejos amigos pasan unos días de vacaciones junto al mar Caspio. Entonces una invitada desaparece, y las pequeñas mentiras se hacen grandes. https://es.wikipedia.org/wiki/About_Elly · https://www.filmaffinity.com/es/film964449.html"
+    },
+    {
+      "day": 24,
+      "title": "💡 Taarof: el arte de la cortesía",
+      "description": "El taarof es la cortesía iraní: el anfitrión insiste, el invitado rechaza, y esto puede repetirse unas tres veces antes de que alguien diga lo que quiere de verdad. Si alguien de Irán te ofrece algo, lo normal es decir primero un «no» amable. https://en.wikipedia.org/wiki/Taarof"
+    },
+    {
+      "day": 25,
+      "title": "🎬 Un tiempo para los caballos borrachos (2000)",
+      "description": "Dirigida por Bahman Ghobadi. Unos hermanos kurdos huérfanos trabajan en las montañas nevadas para pagar la operación de uno de ellos. Intensa y triste; no es para niños pequeños. https://en.wikipedia.org/wiki/A_Time_for_Drunken_Horses · https://www.filmaffinity.com/es/film810594.html"
+    },
+    {
+      "day": 26,
+      "title": "💡 Muchas lenguas, un solo país",
+      "description": "Esta película está en kurdo, una de las muchas lenguas que se hablan en Irán. La lengua oficial es el persa, también llamado farsi. Pertenece a la misma gran familia que el español: madre se dice «mādar», y nuevo se dice «now», como en Nowruz. https://es.wikipedia.org/wiki/Idioma_persa"
+    },
+    {
+      "day": 27,
+      "title": "🎬 Downpour (1972)",
+      "description": "Dirigida por Bahram Beyzaie. Un maestro tímido recién llegado se enamora en un barrio pobre de Teherán donde todo el mundo mira. Divertida, romántica y llena de energía. https://en.wikipedia.org/wiki/Downpour_(film) · https://www.filmaffinity.com/es/film317581.html"
+    },
+    {
+      "day": 28,
+      "title": "💡 Salvada gracias a la última copia",
+      "description": "Solo se conocía una copia de Downpour. En 2011 se restauró con cuidado y con la ayuda del director, dentro del proyecto World Cinema de Martin Scorsese, y hoy podemos volver a verla."
+    },
+    {
+      "day": 29,
+      "title": "🎬 Chess of the Wind (1976)",
+      "description": "Dirigida por Mohammad Reza Aslani. Una familia se disputa una herencia en una mansión oscura, a la luz de las velas. Un elegante misterio gótico para adultos. https://en.wikipedia.org/wiki/Chess_of_the_Wind · https://www.filmaffinity.com/es/film310081.html"
+    },
+    {
+      "day": 30,
+      "title": "💡 Encontrada en una tienda de trastos",
+      "description": "Chess of the Wind estuvo prohibida y se dio por perdida durante décadas. En 2014, los hijos del director encontraron las latas de película en una tienda de trastos de Teherán, donde se vendían como decoración. La versión restaurada se estrenó en 2020."
+    },
+    {
+      "day": 31,
+      "title": "🎬 Hit the Road (2021)",
+      "description": "Dirigida por Panah Panahi. Una familia cruza Irán en coche con un perro enfermo y un niño muy ruidoso, mientras los padres ocultan el motivo del viaje. Divertida y conmovedora. https://es.wikipedia.org/wiki/Hit_the_Road_(pel%C3%ADcula) · https://www.filmaffinity.com/es/film510672.html"
+    },
+    {
+      "day": 32,
+      "title": "💡 Canciones para el coche",
+      "description": "En Hit the Road suenan viejas canciones persas de artistas como Delkash, Hayedeh y Ebi. Busca una en internet y ponla hoy mientras haces algo en casa. 🎶"
+    },
+    {
+      "day": 33,
+      "title": "🎬 Mi postre favorito (2024)",
+      "description": "Dirigida por Maryam Moghaddam y Behtash Sanaeeha. Una viuda de 70 años de Teherán decide volver a buscar el amor e invita a un hombre a su casa una noche. Tierna, divertida y triste; para adultos. https://en.wikipedia.org/wiki/My_Favourite_Cake · https://www.filmaffinity.com/es/film155898.html"
+    },
+    {
+      "day": 34,
+      "title": "💡 Un asiento vacío en Berlín",
+      "description": "A los directores de Mi postre favorito se les prohibió viajar, así que se perdieron su propio estreno en el Festival de Berlín de 2024. Hacer cine sincero en Irán puede exigir mucho valor."
+    },
+    {
+      "day": 35,
+      "title": "🎬 Fireworks Wednesday (2006)",
+      "description": "Dirigida por Asghar Farhadi. Una joven a punto de casarse acepta un trabajo de limpieza de un día y se ve en medio de la pelea de una pareja, mientras estallan petardos por todo Teherán poco antes del Nowruz. https://en.wikipedia.org/wiki/Fireworks_Wednesday · https://www.filmaffinity.com/es/film499757.html"
+    },
+    {
+      "day": 36,
+      "title": "💡 Saltar sobre el fuego",
+      "description": "Chaharshanbe Suri es la fiesta del fuego que se celebra la víspera del último miércoles del año. La gente salta sobre pequeñas hogueras y dice «sorkhi-ye to az man, zardi-ye man az to»: dame tu color rojo y llévate mi palidez. 🔥 https://es.wikipedia.org/wiki/Chaharshanbe_Sur%C3%AD"
+    },
+    {
+      "day": 37,
+      "title": "🎬 Mum's Guest (2004)",
+      "description": "Dirigida por Dariush Mehrjui. Llegan invitados inesperados y no hay nada que comer, así que todo el vecindario ayuda a preparar un banquete. Una comedia familiar; una trama secundaria trata de la adicción a las drogas. https://en.wikipedia.org/wiki/Mum%27s_Guest · https://www.filmaffinity.com/es/film110920.html"
+    },
+    {
+      "day": 38,
+      "title": "💡 El invitado es lo primero",
+      "description": "La hospitalidad es muy importante en Irán, y durante el Nowruz las familias se visitan durante días. Siempre hay té, fruta, dulces y frutos secos preparados. Hoy, invita a alguien a tomar té y ofrécele más de lo que pueda comer. 🍵"
+    },
+    {
+      "day": 39,
+      "title": "🎬 El globo blanco (1995)",
+      "description": "Dirigida por Jafar Panahi. En las últimas horas antes del Nowruz, una niña muy decidida sale a comprar un pez de colores y pierde el dinero por el camino. La película perfecta para la víspera de Año Nuevo. https://es.wikipedia.org/wiki/El_globo_blanco · https://www.filmaffinity.com/es/film894655.html"
+    },
+    {
+      "day": 40,
+      "title": "💡 El pez de colores de la mesa",
+      "description": "Muchas familias ponen un pez de colores en la mesa Haft-Sin como símbolo de vida. Su origen es discutido, y hay quien prefiere no ponerlo porque muchos peces sufren. Un pez pintado o de cerámica es una alternativa más amable. ¡Nowruz Piruz! 🌸"
+    }
+  ]
+}

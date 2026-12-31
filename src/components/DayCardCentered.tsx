@@ -1,10 +1,13 @@
 import { isDayAccessible, getDayUnlockDate } from '../utils/dateUtils';
 import { linkify } from '../utils/linkify';
+import type { LinkText } from '../hooks/useI18n';
 
 interface DayCardCenteredProps {
   day: number;
   title: string;
+  subtitle?: string;
   description: string;
+  linkText?: LinkText;
   isCompleted: boolean;
   onToggleComplete: (dayNumber: number) => void;
   onPrevious?: () => void;
@@ -30,7 +33,9 @@ interface DayCardCenteredProps {
 export function DayCardCentered({
   day,
   title,
+  subtitle,
   description,
+  linkText,
   isCompleted,
   onToggleComplete,
   onPrevious,
@@ -135,12 +140,18 @@ export function DayCardCentered({
 
         {/* Content */}
         <div className="text-center pt-6">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+          <h2 className={`text-3xl md:text-4xl font-bold text-gray-900 ${subtitle ? 'mb-2' : 'mb-6'}`}>
             {title}
           </h2>
+          {/* dir="auto" lets Persian text run right to left on a left-to-right page */}
+          {subtitle && (
+            <p dir="auto" className="text-xl md:text-2xl font-medium text-gray-600 mb-6">
+              {subtitle}
+            </p>
+          )}
 
           <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-8">
-            {linkify(description)}
+            {linkify(description, linkText)}
           </p>
 
           {/* Completion Status */}

@@ -5,16 +5,23 @@
 
 const STORAGE_KEY = 'nowruz-completed-days';
 
+// This list was the only one at first, so its saved progress has no list id in the key
+const ORIGINAL_LIST_ID = 'traditional-spring-cleaning';
+
+function getStorageKey(listId: string): string {
+  return listId === ORIGINAL_LIST_ID ? STORAGE_KEY : `${STORAGE_KEY}:${listId}`;
+}
+
 export interface CompletedDays {
   [dayNumber: number]: boolean;
 }
 
 /**
- * Get all completed days from localStorage
+ * Get a list's completed days from localStorage
  */
-export function getCompletedDays(): CompletedDays {
+export function getCompletedDays(listId: string): CompletedDays {
   try {
-    const stored = localStorage.getItem(STORAGE_KEY);
+    const stored = localStorage.getItem(getStorageKey(listId));
     return stored ? JSON.parse(stored) : {};
   } catch (error) {
     console.error('Error reading from localStorage:', error);
@@ -25,17 +32,17 @@ export function getCompletedDays(): CompletedDays {
 /**
  * Check if a specific day is completed
  */
-export function isDayCompleted(dayNumber: number): boolean {
-  const completed = getCompletedDays();
+export function isDayCompleted(listId: string, dayNumber: number): boolean {
+  const completed = getCompletedDays(listId);
   return completed[dayNumber] === true;
 }
 
 /**
  * Mark a day as completed or incomplete
  */
-export function setDayCompleted(dayNumber: number, completed: boolean): void {
+export function setDayCompleted(listId: string, dayNumber: number, completed: boolean): void {
   try {
-    const days = getCompletedDays();
+    const days = getCompletedDays(listId);
     
     if (completed) {
       days[dayNumber] = true;
@@ -43,7 +50,7 @@ export function setDayCompleted(dayNumber: number, completed: boolean): void {
       delete days[dayNumber];
     }
     
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(days));
+    localStorage.setItem(getStorageKey(listId), JSON.stringify(days));
   } catch (error) {
     console.error('Error writing to localStorage:', error);
   }
@@ -52,19 +59,19 @@ export function setDayCompleted(dayNumber: number, completed: boolean): void {
 /**
  * Toggle a day's completion status
  */
-export function toggleDayCompleted(dayNumber: number): boolean {
-  const isCompleted = isDayCompleted(dayNumber);
+export function toggleDayCompleted(listId: string, dayNumber: number): boolean {
+  const isCompleted = isDayCompleted(listId, dayNumber);
   const newStatus = !isCompleted;
-  setDayCompleted(dayNumber, newStatus);
+  setDayCompleted(listId, dayNumber, newStatus);
   return newStatus;
 }
 
 /**
- * Clear all completed days
+ * Clear a list's completed days
  */
-export function clearAllCompleted(): void {
+export function clearAllCompleted(listId: string): void {
   try {
-    localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(getStorageKey(listId));
   } catch (error) {
     console.error('Error clearing localStorage:', error);
   }

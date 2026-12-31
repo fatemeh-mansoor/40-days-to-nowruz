@@ -1,0 +1,235 @@
+{
+  "name": "Cinema i cultura persa 🎬",
+  "description": "Descobreix l’Iran a través de 20 pel·lícules i 20 petites històries sobre la seva cultura. Un dia et proposem una pel·lícula i l’endemà t’expliquem alguna cosa que hi té relació. No cal veure-ho tot: tria les pel·lícules que t’agradin i gaudeix de les curiositats per si soles.",
+  "newcomer": {
+    "title": "No coneixes el cinema persa? Comença aquí",
+    "items": [
+      {
+        "question": "Com funciona?",
+        "answer": "Els dies senars proposen una pel·lícula i els parells expliquen una curiositat que hi té relació. Les curiositats no revelen el final."
+      },
+      {
+        "question": "Amb quina pel·lícula començo?",
+        "answer": "Amb Els nens del cel si busques tendresa, amb Nader i Simin, una separació si prefereixes tensió, o amb Offside si vols riure."
+      },
+      {
+        "question": "On les puc veure?",
+        "answer": "Depèn del país. Busca el títol a les teves plataformes o pregunta a la biblioteca. Si no surt, prova-ho amb el títol en anglès. Tria la versió original amb subtítols."
+      },
+      {
+        "question": "Són per a infants?",
+        "answer": "Els nens del cel, Where Is the Friend's House? i El globus blanc són bones opcions. Consulta abans l’edat recomanada de les altres."
+      },
+      {
+        "question": "Per què algunes semblen lentes?",
+        "answer": "Molts cineastes iranians deixen espai per als petits moments i els finals oberts. Dona’ls 20 minuts i deixa que la història vingui a tu."
+      },
+      {
+        "question": "Què hi té a veure el Nowruz?",
+        "answer": "El compte enrere s’acaba amb l’Any Nou persa, i les últimes pel·lícules t’hi porten: una festa del foc, una casa plena de convidats i un peix vermell."
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "🎬 Els nens del cel (1997)",
+      "description": "Dirigida per Majid Majidi. Un nen perd l’únic parell de sabates de la seva germana petita, i tots dos comparteixen en secret les d’ell. Una primera pel·lícula plena de tendresa, per a totes les edats. https://ca.wikipedia.org/wiki/Children_of_Heaven · https://www.filmaffinity.com/en/film291595.html"
+    },
+    {
+      "day": 2,
+      "title": "💡 Històries petites, cors grans",
+      "description": "Els nens del cel va ser la primera pel·lícula iraniana nominada a l’Oscar a la millor pel·lícula de parla no anglesa. Moltes pel·lícules iranianes molt estimades segueixen un infant amb un problema senzill i mostren, sense alçar la veu, tota la societat que l’envolta."
+    },
+    {
+      "day": 3,
+      "title": "🎬 Where Is the Friend's House? (1987)",
+      "description": "Dirigida per Abbas Kiarostami. Un alumne s’emporta a casa per error la llibreta d’un company i surt a tornar-la-hi perquè no el castiguin. https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F · https://www.filmaffinity.com/en/film701952.html"
+    },
+    {
+      "day": 4,
+      "title": "💡 Un país que estima la poesia",
+      "description": "El títol d’aquesta pel·lícula, que vol dir «On és la casa de l’amic?», prové d’un poema de Sohrab Sepehri, poeta i pintor iranià modern. La poesia forma part de la vida quotidiana a l’Iran: molta gent sap versos de memòria i llegeix Hafez en companyia durant el Nowruz."
+    },
+    {
+      "day": 5,
+      "title": "🎬 The Color of Paradise (1999)",
+      "description": "Dirigida per Majid Majidi. Un nen cec torna de la seva escola de Teheran a un poble del nord verd, on coneix el món amb el tacte i l’oïda. Molt bella, amb alguns moments tristos. https://en.wikipedia.org/wiki/The_Color_of_Paradise · https://www.filmaffinity.com/en/film402718.html"
+    },
+    {
+      "day": 6,
+      "title": "💡 L’Iran no és tot desert",
+      "description": "El nord de l’Iran té boscos verds i boirosos entre les muntanyes i la mar Càspia. S’anomenen boscos hircans i són Patrimoni Mundial de la UNESCO des del 2019. https://ca.wikipedia.org/wiki/Bosc_mixt_hirc%C3%A0_del_Caspi"
+    },
+    {
+      "day": 7,
+      "title": "🎬 Gabbeh (1996)",
+      "description": "Dirigida per Mohsen Makhmalbaf. Una parella d’ancians renta una catifa en un rierol, i la jove que hi ha teixida apareix i els explica la seva història d’amor. Pausada, plena de color i com un somni. https://ca.wikipedia.org/wiki/Gabbeh · https://www.filmaffinity.com/en/film678155.html"
+    },
+    {
+      "day": 8,
+      "title": "💡 Catifes que expliquen històries",
+      "description": "Un gabbeh és una catifa gruixuda i senzilla, teixida a mà per dones qashqai i d’altres grups nòmades del sud-oest de l’Iran. L’art de teixir catifes de Fars i de Kashan forma part del patrimoni cultural immaterial de la UNESCO. https://ca.wikipedia.org/wiki/Catifa_persa"
+    },
+    {
+      "day": 9,
+      "title": "🎬 La vaca (1969)",
+      "description": "Dirigida per Dariush Mehrjui. Un pagès estima la seva vaca més que res. Quan l’animal mor mentre ell és fora, els veïns no s’atreveixen a dir-li la veritat. En blanc i negre, i inoblidable. https://en.wikipedia.org/wiki/The_Cow_(1969_film) · https://www.filmaffinity.com/en/film229723.html"
+    },
+    {
+      "day": 10,
+      "title": "💡 La Nova Onada iraniana",
+      "description": "Per a alguns crítics, La vaca és la primera pel·lícula de la Nova Onada iraniana, quan els cineastes van apostar per històries sòbries, realistes i poètiques. Va sortir del país de contraban i va guanyar un premi de la crítica a Venècia el 1971."
+    },
+    {
+      "day": 11,
+      "title": "🎬 Persèpolis (2007)",
+      "description": "Dirigida per Marjane Satrapi i Vincent Paronnaud. Pel·lícula d’animació sobre una nena rebel que creix a Teheran durant la revolució, basada en la vida de la mateixa Satrapi. Es va fer a França i en francès. https://ca.wikipedia.org/wiki/Pers%C3%A8polis_(pel%C2%B7l%C3%ADcula) · https://www.filmaffinity.com/en/film144674.html"
+    },
+    {
+      "day": 12,
+      "title": "💡 La Persèpolis de debò",
+      "description": "Persèpolis va ser la capital cerimonial de l’Imperi persa fa uns 2.500 anys. A l’Iran l’anomenen Takht-e Jamshid, «el tron de Jamshid», pel rei mític que, segons la llegenda, va crear el Nowruz. Les ruïnes encara són dempeus a prop de Shiraz. https://ca.wikipedia.org/wiki/Pers%C3%A8polis"
+    },
+    {
+      "day": 13,
+      "title": "🎬 Nader i Simin, una separació (2011)",
+      "description": "Dirigida per Asghar Farhadi. Una parella de Teheran no es posa d’acord sobre si marxar del país, i una petita discussió acaba en una crisi per a dues famílies. Atrapa com un thriller. https://ca.wikipedia.org/wiki/Nader_i_Simin,_una_separaci%C3%B3 · https://www.filmaffinity.com/en/film291694.html"
+    },
+    {
+      "day": 14,
+      "title": "💡 Un Oscar i un cognom",
+      "description": "Nader i Simin, una separació va ser la primera pel·lícula iraniana que va guanyar un Oscar. El títol persa vol dir «La separació de Nader i Simin». I un detall que en molts països sorprèn: a l’Iran, com a Catalunya, les dones conserven tradicionalment el seu cognom quan es casen."
+    },
+    {
+      "day": 15,
+      "title": "🎬 The Runner (1984)",
+      "description": "Dirigida per Amir Naderi. Un nen que viu sol en una ciutat portuària del sud recull ampolles, aprèn a llegir i no para mai de córrer. Inspirada en la infantesa del director. https://ca.wikipedia.org/wiki/Davandeh · https://www.filmaffinity.com/en/film442369.html"
+    },
+    {
+      "day": 16,
+      "title": "💡 Kanoon, una escola d’imaginació",
+      "description": "Kanoon, fundat el 1965, és un institut iranià que crea llibres, biblioteques i pel·lícules per a infants i adolescents. Amir Naderi i Abbas Kiarostami hi van treballar abans de ser coneguts arreu del món."
+    },
+    {
+      "day": 17,
+      "title": "🎬 Offside (2006)",
+      "description": "Dirigida per Jafar Panahi. Un grup de noies es vesteix de noi per colar-se en un partit de classificació per al Mundial, i les enxampen. Divertida, àgil i valenta. https://en.wikipedia.org/wiki/Offside_(2006_Iranian_film) · https://www.filmaffinity.com/en/film234306.html"
+    },
+    {
+      "day": 18,
+      "title": "💡 El futbol i les dones que l’estimen",
+      "description": "A Jafar Panahi se li va acudir Offside gràcies a la seva filla, que va anar a un partit tot i que no s’hi deixaven entrar dones. L’octubre del 2019, milers de dones van veure jugar l’Iran a l’estadi Azadi de Teheran, després de gairebé 40 anys."
+    },
+    {
+      "day": 19,
+      "title": "🎬 The Wind Will Carry Us (1999)",
+      "description": "Dirigida per Abbas Kiarostami. Un home de ciutat arriba a un poble kurd remot i no vol dir per què. Una pel·lícula pausada, divertida i bonica sobre l’espera. https://en.wikipedia.org/wiki/The_Wind_Will_Carry_Us · https://www.filmaffinity.com/en/film823851.html"
+    },
+    {
+      "day": 20,
+      "title": "💡 Forugh Farrokhzad",
+      "description": "El títol d’aquesta pel·lícula, que vol dir «El vent se’ns endurà», prové d’un poema de Forugh Farrokhzad (1934-1967). Va escriure obertament sobre l’amor i la vida des de la seva mirada de dona, i és una de les veus més importants de la poesia iraniana moderna. https://ca.wikipedia.org/wiki/Forugh_Farrokhzad"
+    },
+    {
+      "day": 21,
+      "title": "🎬 Close-Up (1990)",
+      "description": "Dirigida per Abbas Kiarostami. Un amant del cinema es fa passar per un director famós i enganya una família. Va passar de debò, i les persones reals s’interpreten a si mateixes. https://en.wikipedia.org/wiki/Close-Up_(1990_film) · https://www.filmaffinity.com/en/film301886.html"
+    },
+    {
+      "day": 22,
+      "title": "💡 Real o interpretat?",
+      "description": "Barrejar la vida real i la ficció és una idea molt estimada en el cinema iranià. A Close-Up, els protagonistes de la història real representen el seu propi passat. Gabbeh, la pel·lícula del dia 7, va començar com a documental i es va convertir en un conte."
+    },
+    {
+      "day": 23,
+      "title": "🎬 About Elly (2009)",
+      "description": "Dirigida per Asghar Farhadi. Uns vells amics passen uns dies de vacances vora la mar Càspia. Aleshores una convidada desapareix, i les petites mentides es fan grans. https://en.wikipedia.org/wiki/About_Elly · https://www.filmaffinity.com/en/film964449.html"
+    },
+    {
+      "day": 24,
+      "title": "💡 Taarof: l’art de la cortesia",
+      "description": "El taarof és la cortesia iraniana: l’amfitrió insisteix, el convidat refusa, i això es pot repetir unes tres vegades abans que algú digui què vol de debò. Si algú de l’Iran t’ofereix alguna cosa, el més normal és dir primer un «no» amable. https://en.wikipedia.org/wiki/Taarof"
+    },
+    {
+      "day": 25,
+      "title": "🎬 A Time for Drunken Horses (2000)",
+      "description": "Dirigida per Bahman Ghobadi. Uns germans kurds orfes treballen a les muntanyes nevades per pagar l’operació d’un d’ells. Intensa i trista; no és per a infants petits. https://en.wikipedia.org/wiki/A_Time_for_Drunken_Horses · https://www.filmaffinity.com/en/film810594.html"
+    },
+    {
+      "day": 26,
+      "title": "💡 Moltes llengües, un sol país",
+      "description": "Aquesta pel·lícula és en kurd, una de les moltes llengües que es parlen a l’Iran. La llengua oficial és el persa, també anomenat farsi. Pertany a la mateixa gran família que el català: mare es diu «mādar», i nou es diu «now», com a Nowruz. https://ca.wikipedia.org/wiki/Persa"
+    },
+    {
+      "day": 27,
+      "title": "🎬 Downpour (1972)",
+      "description": "Dirigida per Bahram Beyzaie. Un mestre tímid acabat d’arribar s’enamora en un barri pobre de Teheran on tothom mira. Divertida, romàntica i plena d’energia. https://en.wikipedia.org/wiki/Downpour_(film) · https://www.filmaffinity.com/en/film317581.html"
+    },
+    {
+      "day": 28,
+      "title": "💡 Salvada gràcies a l’última còpia",
+      "description": "Només es coneixia una còpia de Downpour. El 2011 es va restaurar amb cura i amb l’ajuda del director, dins del projecte World Cinema de Martin Scorsese, i avui la podem tornar a veure."
+    },
+    {
+      "day": 29,
+      "title": "🎬 Chess of the Wind (1976)",
+      "description": "Dirigida per Mohammad Reza Aslani. Una família es disputa una herència en una mansió fosca, a la llum de les espelmes. Un misteri gòtic elegant per a adults. https://en.wikipedia.org/wiki/Chess_of_the_Wind · https://www.filmaffinity.com/en/film310081.html"
+    },
+    {
+      "day": 30,
+      "title": "💡 Trobada en una botiga de trastos",
+      "description": "Chess of the Wind va estar prohibida i es va donar per perduda durant dècades. El 2014, els fills del director van trobar les llaunes de pel·lícula en una botiga de trastos de Teheran, on es venien com a decoració. La versió restaurada es va estrenar el 2020."
+    },
+    {
+      "day": 31,
+      "title": "🎬 Hit the Road (2021)",
+      "description": "Dirigida per Panah Panahi. Una família travessa l’Iran en cotxe amb un gos malalt i un nen molt sorollós, mentre els pares amaguen el motiu del viatge. Divertida i commovedora. https://ca.wikipedia.org/wiki/Hit_the_Road · https://www.filmaffinity.com/en/film510672.html"
+    },
+    {
+      "day": 32,
+      "title": "💡 Cançons per al cotxe",
+      "description": "A Hit the Road sonen velles cançons perses d’artistes com Delkash, Hayedeh i Ebi. Busca’n una a internet i posa-la avui mentre fas alguna cosa a casa. 🎶"
+    },
+    {
+      "day": 33,
+      "title": "🎬 Les meves postres preferides (2024)",
+      "description": "Dirigida per Maryam Moghaddam i Behtash Sanaeeha. Una vídua de 70 anys de Teheran decideix tornar a buscar l’amor i convida un home a casa una nit. Tendra, divertida i trista; per a adults. https://ca.wikipedia.org/wiki/Les_meves_postres_preferides · https://www.filmaffinity.com/en/film155898.html"
+    },
+    {
+      "day": 34,
+      "title": "💡 Un seient buit a Berlín",
+      "description": "Als directors de Les meves postres preferides se’ls va prohibir viatjar, i per això es van perdre la seva pròpia estrena al Festival de Berlín del 2024. Fer cinema sincer a l’Iran pot demanar molt de coratge."
+    },
+    {
+      "day": 35,
+      "title": "🎬 Fireworks Wednesday (2006)",
+      "description": "Dirigida per Asghar Farhadi. Una jove a punt de casar-se accepta una feina de neteja d’un dia i es troba enmig de la baralla d’una parella, mentre esclaten petards per tot Teheran poc abans del Nowruz. https://en.wikipedia.org/wiki/Fireworks_Wednesday · https://www.filmaffinity.com/en/film499757.html"
+    },
+    {
+      "day": 36,
+      "title": "💡 Saltar per sobre del foc",
+      "description": "Chaharshanbe Suri és la festa del foc que se celebra la vigília de l’últim dimecres de l’any. La gent salta per sobre de petites fogueres i diu «sorkhi-ye to az man, zardi-ye man az to»: dona’m el teu color vermell i emporta’t la meva pal·lidesa. 🔥 https://en.wikipedia.org/wiki/Chaharshanbe_Suri"
+    },
+    {
+      "day": 37,
+      "title": "🎬 Mum's Guest (2004)",
+      "description": "Dirigida per Dariush Mehrjui. Arriben convidats inesperats i no hi ha res per menjar, així que tot el veïnat ajuda a preparar un banquet. Una comèdia familiar; una trama secundària tracta de l’addicció a les drogues. https://en.wikipedia.org/wiki/Mum%27s_Guest · https://www.filmaffinity.com/en/film110920.html"
+    },
+    {
+      "day": 38,
+      "title": "💡 El convidat és el primer",
+      "description": "L’hospitalitat és molt important a l’Iran, i durant el Nowruz les famílies es visiten durant dies. Sempre hi ha te, fruita, dolços i fruita seca a punt. Avui, convida algú a prendre te i ofereix-li més del que pugui menjar. 🍵"
+    },
+    {
+      "day": 39,
+      "title": "🎬 El globus blanc (1995)",
+      "description": "Dirigida per Jafar Panahi. En les últimes hores abans del Nowruz, una nena molt decidida surt a comprar un peix vermell i perd els diners pel camí. La pel·lícula perfecta per a la vigília d’Any Nou. https://ca.wikipedia.org/wiki/El_globus_blanc · https://www.filmaffinity.com/en/film894655.html"
+    },
+    {
+      "day": 40,
+      "title": "💡 El peix vermell de la taula",
+      "description": "Moltes famílies posen un peix vermell a la taula Haft-Sin com a símbol de vida. El seu origen és discutit, i hi ha qui prefereix no posar-n’hi perquè molts peixos pateixen. Un peix pintat o de ceràmica és una alternativa més amable. Nowruz Piruz! 🌸"
+    }
+  ]
+}

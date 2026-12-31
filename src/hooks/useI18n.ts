@@ -24,6 +24,14 @@ export interface NewcomerText {
 }
 
 /**
+ * Labels for links: the phrase stands alone, the name follows "Learn more:"
+ */
+export interface LinkText {
+  wikipedia: { name: string; phrase: string };
+  youtube: { name: string; phrase: string };
+}
+
+/**
  * Translation data structure (UI text only)
  */
 export interface TranslationData {
@@ -48,8 +56,18 @@ export interface TranslationData {
   installApp: string;
   // Optional: a browser may briefly pair new code with a cached older file
   celebration?: CelebrationText;
+  links?: LinkText;
   // Also omitted in languages whose readers already know Nowruz
   newcomer?: NewcomerText;
+}
+
+/**
+ * An entry in task-lists/index.json; the id is the list's folder name
+ */
+export interface TaskListOption {
+  id: string;
+  path: string;
+  names: Partial<Record<Language, string>>;
 }
 
 /**
@@ -63,14 +81,17 @@ export interface TaskList {
   days: Array<{
     day: number;
     title: string;
+    // Shown on its own line under the title, e.g. a film's original title
+    subtitle?: string;
     description: string;
   }>;
+  // Replaces the general newcomer introduction for this list
+  newcomer?: NewcomerText;
 }
 
 const STORAGE_KEY_LANG = 'nowruz-language';
-const STORAGE_KEY_TASKLIST = 'nowruz-tasklist';
 const DEFAULT_LANGUAGE: Language = 'en';
-const DEFAULT_TASKLIST = 'traditional-spring-cleaning';
+export const DEFAULT_TASKLIST = 'traditional-spring-cleaning';
 
 /**
  * Custom hook for internationalization and task lists
@@ -86,18 +107,23 @@ export function useI18n() {
     }
   });
 
-  const [taskListId, setTaskListIdState] = useState<string>(() => {
-    try {
-      const stored = localStorage.getItem(STORAGE_KEY_TASKLIST);
-      return stored || DEFAULT_TASKLIST;
-    } catch {
-      return DEFAULT_TASKLIST;
-    }
-  });
+  // Each list has its own page, which names the list in its <html> tag
+  const taskListId = document.documentElement.dataset.taskList ?? DEFAULT_TASKLIST;
 
   const [translations, setTranslations] = useState<TranslationData | null>(null);
   const [taskList, setTaskList] = useState<TaskList | null>(null);
+  const [taskListOptions, setTaskListOptions] = useState<TaskListOption[]>([]);
   const [isLoading, setIsLoading] = useState(true);
+
+  // Load the available task lists. Without them the current list still works.
+  useEffect(() => {
+    fetch('/translations/task-lists/index.json')
+      .then(res => res.json())
+      .then((options: TaskListOption[]) => setTaskListOptions(options))
+      .catch(error => {
+        console.error('Error loading the task list index:', error);
+      });
+  }, []);
 
   // Load translation data when language changes
   useEffect(() => {
@@ -162,17 +188,22 @@ export function useI18n() {
           return {
             day: day.day,
             title: translation?.title || day.title,
+            subtitle: translation?.subtitle || day.subtitle,
             description: translation?.description || day.description
           };
         });
         
         if (!cancelled) {
           setTaskList({
-            id: mainData.id,
+            // The folder name, which progress is saved under
+            id: taskListId,
             mainLanguage: mainData.mainLanguage,
             name: translationData?.name || mainData.name,
             description: translationData?.description || mainData.description,
-            days: mergedDays
+            days: mergedDays,
+            newcomer:
+              translationData?.newcomer ??
+              (language === mainData.mainLanguage ? mainData.newcomer : undefined)
           });
         }
       } catch (error) {
@@ -205,23 +236,13 @@ export function useI18n() {
     }
   };
 
-  // Change task list and persist to localStorage
-  const setTaskListId = (newTaskListId: string) => {
-    setTaskListIdState(newTaskListId);
-    try {
-      localStorage.setItem(STORAGE_KEY_TASKLIST, newTaskListId);
-    } catch (error) {
-      console.error('Error saving task list preference:', error);
-    }
-  };
-
   return {
     language,
     setLanguage,
     translations,
     taskList,
     taskListId,
-    setTaskListId,
+    taskListOptions,
     isLoading,
   };
 }

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
-import { useI18n } from './hooks/useI18n';
+import { DEFAULT_TASKLIST, useI18n } from './hooks/useI18n';
 import { isDayCompleted, toggleDayCompleted, clearAllCompleted } from './utils/storage';
 import { getCelebrationDay, getCurrentDayNumber, getDaysUntilNowruz } from './utils/dateUtils';
 import { Header } from './components/Header';
@@ -8,6 +8,8 @@ import { LanguageSwitcher } from './components/LanguageSwitcher';
 import { DayCardCentered } from './components/DayCardCentered';
 import { NowruzCelebration } from './components/NowruzCelebration';
 import { NewcomerSection } from './components/NewcomerSection';
+import { TaskListPicker } from './components/TaskListPicker';
+import { getTaskListName } from './utils/taskLists';
 import { InstallPWA } from './components/InstallPWA';
 
 /**
@@ -15,7 +17,8 @@ import { InstallPWA } from './components/InstallPWA';
  * Manages the 40-day Nowruz countdown with single card view
  */
 export function App() {
-  const { language, setLanguage, translations, taskList, isLoading } = useI18n();
+  const { language, setLanguage, translations, taskList, taskListId, taskListOptions, isLoading } =
+    useI18n();
 
   // Track completion state to trigger re-renders
   const [_, setCompletionVersion] = useState(0);
@@ -43,13 +46,15 @@ export function App() {
   });
 
   const handleToggleComplete = (dayNumber: number) => {
-    toggleDayCompleted(dayNumber);
-    setCompletionVersion(v => v + 1);
+    if (taskList) {
+      toggleDayCompleted(taskList.id, dayNumber);
+      setCompletionVersion(v => v + 1);
+    }
   };
 
   const handleResetAll = () => {
-    if (window.confirm(translations?.resetAll + '?')) {
-      clearAllCompleted();
+    if (taskList && window.confirm(translations?.resetAll + '?')) {
+      clearAllCompleted(taskList.id);
       setCompletionVersion(v => v + 1);
     }
   };
@@ -90,13 +95,21 @@ export function App() {
     return <div>Error: Task not found for day {displayDay}</div>;
   }
 
+  const listOption = taskListOptions.find(option => option.id === taskList.id);
+  const listName = listOption ? getTaskListName(listOption, language) : taskList.name;
+  const pageTitle =
+    taskList.id === DEFAULT_TASKLIST
+      ? `${translations.title} | ${translations.subtitle}`
+      : `${listName} | ${translations.title}`;
+  const newcomerText = taskList.newcomer ?? translations.newcomer;
+
   const title = dayTask.title;
   const description = dayTask.description;
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-green-50 to-yellow-50 flex flex-col">
       <Helmet>
-        <title>{translations.title} | {translations.subtitle}</title>
+        <title>{pageTitle}</title>
         <meta name="description" content={`${translations.title} - ${taskList.description}`} />
         <html lang={language} dir={translations.dir} />
       </Helmet>
@@ -122,6 +135,12 @@ export function App() {
           />
         </div>
 
+        <TaskListPicker
+          options={taskListOptions}
+          currentId={taskListId}
+          language={language}
+        />
+
         {celebrationDay !== null && translations.celebration && (
           <NowruzCelebration
             day={celebrationDay}
@@ -130,15 +149,17 @@ export function App() {
           />
         )}
 
-        {translations.newcomer && <NewcomerSection text={translations.newcomer} />}
+        {newcomerText && <NewcomerSection text={newcomerText} />}
 
         {/* Main Card - Single Day View */}
         <main className="flex-1 flex items-start md:items-center py-4 md:py-8">
           <DayCardCentered
             day={displayDay}
             title={title}
+            subtitle={dayTask.subtitle}
             description={description}
-            isCompleted={isDayCompleted(displayDay)}
+            linkText={translations.links}
+            isCompleted={isDayCompleted(taskList.id, displayDay)}
             onToggleComplete={handleToggleComplete}
             onPrevious={handlePrevious}
             onNext={handleNext}
@@ -166,7 +187,7 @@ export function App() {
             <span>Day {displayDay} of 40</span>
             <span>•</span>
             <span>
-              {taskList.days.filter((_, i) => isDayCompleted(i + 1)).length} completed
+              {taskList.days.filter((_, i) => isDayCompleted(taskList.id, i + 1)).length} completed
             </span>
           </div>
         </div>
@@ -174,7 +195,7 @@ export function App() {
 
         {/* only show reset if there is at least one completed day */}
         {
-          taskList.days.some((_, i) => isDayCompleted(i + 1)) && (
+          taskList.days.some((_, i) => isDayCompleted(taskList.id, i + 1)) && (
             <div className="mt-8 text-center">
               <button
                 onClick={handleResetAll}
@@ -189,7 +210,7 @@ export function App() {
         {/* Footer */}
         <footer className="mt-12 text-center text-sm text-gray-500">
           <p>
-            Traditional Spring Cleaning Tasks
+            {listName}
           </p>
           <p className="mt-2">
             Open source project • MIT License •{' '}

@@ -53,5 +53,15 @@
         "answer": "¡Sí! No hace falta ser persa ni completar los 40 días. Elige las tradiciones que te gusten y usa lo que tengas en casa."
       }
     ]
+  },
+  "links": {
+    "wikipedia": {
+      "name": "Wikipedia",
+      "phrase": "Leer más en Wikipedia"
+    },
+    "youtube": {
+      "name": "YouTube",
+      "phrase": "Ver en YouTube"
+    }
   }
 }
