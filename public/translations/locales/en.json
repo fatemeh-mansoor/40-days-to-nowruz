@@ -16,5 +16,41 @@
   "springEquinox": "Spring Equinox",
   "currentDay": "Current Day",
   "resetAll": "Reset All Tasks",
-  "installApp": "Install App"
+  "installApp": "Install App",
+  "celebration": {
+    "greeting": "Happy Nowruz! 🌸",
+    "dayLabel": "Day {day} of {total}",
+    "message": "The new year has begun! For the next two weeks, families visit each other, usually starting with the oldest relatives, and share tea, sweets and nuts. The holiday ends with Sizdah Bedar, a day of picnics outdoors.",
+    "sizdahBedarLabel": "Sizdah Bedar (picnic day)",
+    "sizdahBedarToday": "Today is Sizdah Bedar, the last day of the holiday! Families spend it outdoors with a picnic. Many people tie knots in their sabzeh (the green sprouts from the Haft-Sin table) while making a wish, then return it to nature."
+  },
+  "newcomer": {
+    "title": "New to Nowruz? Start here",
+    "items": [
+      {
+        "question": "What is it?",
+        "answer": "Nowruz means “new day”. It is the Persian New Year, and it begins at the exact moment spring starts in the Northern Hemisphere. People have celebrated it for more than 3,000 years."
+      },
+      {
+        "question": "Who celebrates it?",
+        "answer": "Hundreds of millions of people of many faiths, in Iran, Afghanistan, Tajikistan, Azerbaijan, Kurdish communities, Central Asia and around the world."
+      },
+      {
+        "question": "How do I say it?",
+        "answer": "Say “no-ROOZ”. To wish someone a happy new year, say “Nowruz piruz” (pee-ROOZ)."
+      },
+      {
+        "question": "What is a Haft-Sin table?",
+        "answer": "A table set for the new year with seven items whose Persian names start with the letter “sin” (S). Each has a meaning, such as green sprouts for rebirth and apples for beauty."
+      },
+      {
+        "question": "What happens after Nowruz?",
+        "answer": "The holiday lasts 13 days. Families visit each other, starting with the oldest relatives. It ends with Sizdah Bedar (“seez-DAH beh-DAR”), when everyone goes outdoors for a picnic."
+      },
+      {
+        "question": "Can I join in?",
+        "answer": "Yes! You don’t need to be Persian or do all 40 days. Pick the traditions you like and use what you have at home."
+      }
+    ]
+  }
 }

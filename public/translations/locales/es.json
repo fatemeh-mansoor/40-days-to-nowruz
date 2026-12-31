@@ -17,5 +17,41 @@
   "springEquinox": "Equinoccio de Primavera",
   "currentDay": "Día Actual",
   "resetAll": "Restablecer Todas las Tareas",
-  "installApp": "Instalar App"
+  "installApp": "Instalar App",
+  "celebration": {
+    "greeting": "¡Feliz Nowruz! 🌸",
+    "dayLabel": "Día {day} de {total}",
+    "message": "¡Ha empezado el año nuevo! Durante las próximas dos semanas, las familias se visitan, normalmente empezando por los parientes mayores, y comparten té, dulces y frutos secos. La fiesta termina con Sizdah Bedar, un día de pícnic al aire libre.",
+    "sizdahBedarLabel": "Sizdah Bedar (día de pícnic)",
+    "sizdahBedarToday": "¡Hoy es Sizdah Bedar, el último día de la fiesta! Las familias lo pasan al aire libre con un pícnic. Muchas personas hacen nudos en el sabzeh (los brotes verdes de la mesa Haft-Sin) mientras piden un deseo y luego lo devuelven a la naturaleza."
+  },
+  "newcomer": {
+    "title": "¿No conoces el Nowruz? Empieza aquí",
+    "items": [
+      {
+        "question": "¿Qué es?",
+        "answer": "Nowruz significa «nuevo día». Es el Año Nuevo persa y comienza en el momento exacto en que empieza la primavera en el hemisferio norte. Se celebra desde hace más de 3.000 años."
+      },
+      {
+        "question": "¿Quién lo celebra?",
+        "answer": "Cientos de millones de personas de distintas religiones, en Irán, Afganistán, Tayikistán, Azerbaiyán, las comunidades kurdas, Asia Central y todo el mundo."
+      },
+      {
+        "question": "¿Cómo se pronuncia?",
+        "answer": "Se dice «nou-RUS», con un zumbido suave en la última letra. Para desear feliz año, di «Nowruz piruz» (pi-RUS)."
+      },
+      {
+        "question": "¿Qué es la mesa Haft-Sin?",
+        "answer": "Una mesa de Año Nuevo con siete elementos cuyos nombres en persa empiezan por la letra «sin» (S). Cada uno tiene un significado: los brotes verdes, el renacimiento; la manzana, la belleza."
+      },
+      {
+        "question": "¿Qué pasa después del Nowruz?",
+        "answer": "La fiesta dura 13 días. Las familias se visitan, empezando por los parientes mayores. Termina con Sizdah Bedar («sis-DAH be-DAR»), cuando todo el mundo sale de pícnic al aire libre."
+      },
+      {
+        "question": "¿Puedo participar?",
+        "answer": "¡Sí! No hace falta ser persa ni completar los 40 días. Elige las tradiciones que te gusten y usa lo que tengas en casa."
+      }
+    ]
+  }
 }

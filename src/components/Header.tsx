@@ -1,4 +1,4 @@
-import { getDaysUntilNowruz, getNowruzDate } from '../utils/dateUtils';
+import { getCelebrationDay, getDaysUntilNowruz, getNowruzDate } from '../utils/dateUtils';
 
 interface HeaderProps {
   taskListName: string;
@@ -35,14 +35,17 @@ export function Header({ taskListName, taskListDescription, daysRemainingText, s
   const formattedTime = nowruzDate.toLocaleTimeString(locale, timeOptions);
 
   return (
-    <header className="text-center mb-8">
-      <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2">
+    <header className="text-center mb-4 md:mb-8">
+      <h1 className="text-3xl md:text-5xl font-bold text-gray-900 mb-2">
         {taskListName}
       </h1>
-      <p className="text-xl md:text-2xl text-green-600 font-semibold mb-4">
-        {daysRemaining} {daysRemainingText}
-      </p>
-      <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
+      {getCelebrationDay() === null && (
+        <p className="text-xl md:text-2xl text-green-600 font-semibold mb-2 md:mb-4">
+          {daysRemaining} {daysRemainingText}
+        </p>
+      )}
+      {/* On phones the description is shown below the task instead */}
+      <p className="hidden md:block text-gray-600 mb-6 max-w-2xl mx-auto">
         {taskListDescription}
       </p>
       

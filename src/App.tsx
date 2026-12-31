@@ -1,11 +1,13 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useI18n } from './hooks/useI18n';
 import { isDayCompleted, toggleDayCompleted, clearAllCompleted } from './utils/storage';
-import { getCurrentDayNumber, getDaysUntilNowruz } from './utils/dateUtils';
+import { getCelebrationDay, getCurrentDayNumber, getDaysUntilNowruz } from './utils/dateUtils';
 import { Header } from './components/Header';
 import { LanguageSwitcher } from './components/LanguageSwitcher';
 import { DayCardCentered } from './components/DayCardCentered';
+import { NowruzCelebration } from './components/NowruzCelebration';
+import { NewcomerSection } from './components/NewcomerSection';
 import { InstallPWA } from './components/InstallPWA';
 
 /**
@@ -17,6 +19,13 @@ export function App() {
 
   // Track completion state to trigger re-renders
   const [_, setCompletionVersion] = useState(0);
+
+  // Refresh the date-based parts, so an open page changes over at the equinox
+  const [, setTick] = useState(0);
+  useEffect(() => {
+    const timer = setInterval(() => setTick(t => t + 1), 30_000);
+    return () => clearInterval(timer);
+  }, []);
 
   // Track which day to display
   const [displayDay, setDisplayDay] = useState<number>(() => {
@@ -71,6 +80,7 @@ export function App() {
   }
 
   const currentDayNumber = getCurrentDayNumber();
+  const celebrationDay = getCelebrationDay();
   const isCurrentDay = currentDayNumber === displayDay;
 
   // Get the task for the display day
@@ -90,9 +100,9 @@ export function App() {
         <meta name="description" content={`${translations.title} - ${taskList.description}`} />
         <html lang={language} dir={translations.dir} />
       </Helmet>
-      <div className="container mx-auto px-4 py-8 max-w-6xl flex-1 flex flex-col relative">
+      <div className="container mx-auto px-4 py-4 md:py-8 max-w-6xl flex-1 flex flex-col relative">
         {/* Language Switcher - Fixed to top right */}
-        <div className="absolute top-8 right-4 z-10">
+        <div className="absolute top-4 md:top-8 right-4 z-10">
           <LanguageSwitcher
             currentLanguage={language}
             onLanguageChange={setLanguage}
@@ -112,8 +122,18 @@ export function App() {
           />
         </div>
 
+        {celebrationDay !== null && translations.celebration && (
+          <NowruzCelebration
+            day={celebrationDay}
+            text={translations.celebration}
+            locale={translations.locale}
+          />
+        )}
+
+        {translations.newcomer && <NewcomerSection text={translations.newcomer} />}
+
         {/* Main Card - Single Day View */}
-        <main className="flex-1 flex items-center py-8">
+        <main className="flex-1 flex items-start md:items-center py-4 md:py-8">
           <DayCardCentered
             day={displayDay}
             title={title}
@@ -136,6 +156,9 @@ export function App() {
             isCurrentDay={isCurrentDay}
           />
         </main>
+
+        {/* Phones only: the header hides this so the task is reachable without scrolling */}
+        <p className="md:hidden mt-4 text-center text-gray-600">{taskList.description}</p>
 
         {/* Progress Indicator */}
         <div className="mt-8 text-center">

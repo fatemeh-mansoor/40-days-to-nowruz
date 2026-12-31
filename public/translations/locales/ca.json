@@ -17,5 +17,41 @@
   "springEquinox": "Equinocci de Primavera",
   "currentDay": "Dia Actual",
   "resetAll": "Restablir Totes les Tasques",
-  "installApp": "Instal·lar App"
+  "installApp": "Instal·lar App",
+  "celebration": {
+    "greeting": "Feliç Nowruz! 🌸",
+    "dayLabel": "Dia {day} de {total}",
+    "message": "Ha començat l’any nou! Durant les dues setmanes següents, les famílies es visiten, normalment començant pels parents més grans, i comparteixen te, dolços i fruita seca. La festa s’acaba amb Sizdah Bedar, un dia de pícnic a l’aire lliure.",
+    "sizdahBedarLabel": "Sizdah Bedar (dia de pícnic)",
+    "sizdahBedarToday": "Avui és Sizdah Bedar, l’últim dia de la festa! Les famílies el passen a l’aire lliure amb un pícnic. Moltes persones fan nusos al sabzeh (els brots verds de la taula Haft-Sin) mentre demanen un desig i després el retornen a la natura."
+  },
+  "newcomer": {
+    "title": "No coneixes el Nowruz? Comença aquí",
+    "items": [
+      {
+        "question": "Què és?",
+        "answer": "Nowruz significa «nou dia». És l’Any Nou persa i comença en el moment exacte en què arriba la primavera a l’hemisferi nord. Se celebra des de fa més de 3.000 anys."
+      },
+      {
+        "question": "Qui el celebra?",
+        "answer": "Centenars de milions de persones de diferents religions, a l’Iran, l’Afganistan, el Tadjikistan, l’Azerbaidjan, les comunitats kurdes, l’Àsia Central i arreu del món."
+      },
+      {
+        "question": "Com es pronuncia?",
+        "answer": "Es diu «nou-RUZ», amb la z de «zero». Per desitjar bon any, digues «Nowruz piruz» (pi-RUZ)."
+      },
+      {
+        "question": "Què és la taula Haft-Sin?",
+        "answer": "Una taula d’Any Nou amb set elements que en persa comencen per la lletra «sin» (S). Cadascun té un significat: els brots verds, el renaixement; la poma, la bellesa."
+      },
+      {
+        "question": "Què passa després del Nowruz?",
+        "answer": "La festa dura 13 dies. Les famílies es visiten, començant pels parents més grans. S’acaba amb Sizdah Bedar («siz-DAH be-DAR»), quan tothom surt a fer un pícnic a l’aire lliure."
+      },
+      {
+        "question": "Hi puc participar?",
+        "answer": "I tant! No cal ser persa ni completar els 40 dies. Tria les tradicions que t’agradin i fes servir el que tinguis a casa."
+      }
+    ]
+  }
 }

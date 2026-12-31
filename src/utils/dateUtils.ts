@@ -24,16 +24,62 @@ function getSpringEquinox(year: number): Date {
   return new Date(Date.UTC(year, 2, 20, 12, 0, 0));
 }
 
+/** The holiday runs from the equinox to Sizdah Bedar, the 13th day of the new year */
+export const CELEBRATION_DAYS = 13;
+
 /**
- * Get the spring equinox date for display
+ * Get the first day of the Persian year (1 Farvardin) as a local calendar date.
+ * If the equinox falls after noon in Tehran, the year starts the next day.
+ */
+function getFirstOfFarvardin(year: number): Date {
+  const TEHRAN_OFFSET_MS = 3.5 * 60 * 60 * 1000;
+  const tehran = new Date(getSpringEquinox(year).getTime() + TEHRAN_OFFSET_MS);
+  const day = tehran.getUTCDate() + (tehran.getUTCHours() >= 12 ? 1 : 0);
+  return new Date(year, tehran.getUTCMonth(), day);
+}
+
+/**
+ * Get the date of Sizdah Bedar in the current year
+ */
+export function getSizdahBedarDate(): Date {
+  const date = getFirstOfFarvardin(new Date().getFullYear());
+  date.setDate(date.getDate() + CELEBRATION_DAYS - 1);
+  return date;
+}
+
+/**
+ * Get the current day of the Nowruz holiday (1-13)
+ * Returns null outside the holiday
+ */
+export function getCelebrationDay(): number | null {
+  const now = new Date();
+  const year = now.getFullYear();
+
+  if (now < getSpringEquinox(year)) {
+    return null;
+  }
+
+  const today = new Date(year, now.getMonth(), now.getDate());
+  // Rounded because a daylight saving change makes one day 23 or 25 hours long
+  const daysSinceFirst = Math.round(
+    (today.getTime() - getFirstOfFarvardin(year).getTime()) / (1000 * 60 * 60 * 24)
+  );
+  // The hours between the equinox and 1 Farvardin count as day 1
+  const day = Math.max(1, daysSinceFirst + 1);
+
+  return day <= CELEBRATION_DAYS ? day : null;
+}
+
+/**
+ * Get the spring equinox to display: this year's until the holiday ends, then next year's
  */
 export function getNowruzDate(): Date {
   const today = new Date();
   const currentYear = today.getFullYear();
   let nowruz = getSpringEquinox(currentYear);
   
-  // If Nowruz has passed this year, get next year's
-  if (today > nowruz) {
+  // Once this year's holiday is over, count down to next year
+  if (today >= nowruz && getCelebrationDay() === null) {
     nowruz = getSpringEquinox(currentYear + 1);
   }
   
@@ -71,8 +117,13 @@ export function getCurrentDayNumber(): number | null {
 
 /**
  * Check if a specific day is accessible (current or past)
+ * All days stay open during the Nowruz holiday
  */
 export function isDayAccessible(dayNumber: number): boolean {
+  if (getCelebrationDay() !== null) {
+    return true;
+  }
+
   const currentDay = getCurrentDayNumber();
   
   if (currentDay === null) {

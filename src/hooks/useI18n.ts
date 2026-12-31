@@ -5,6 +5,25 @@ import { useState, useEffect } from 'react';
 export type Language = 'en' | 'fa' | 'es' | 'ca';
 
 /**
+ * Text for the greeting shown during the Nowruz holiday
+ */
+export interface CelebrationText {
+  greeting: string;
+  dayLabel: string;
+  message: string;
+  sizdahBedarLabel: string;
+  sizdahBedarToday: string;
+}
+
+/**
+ * Text for the introduction to Nowruz
+ */
+export interface NewcomerText {
+  title: string;
+  items: Array<{ question: string; answer: string }>;
+}
+
+/**
  * Translation data structure (UI text only)
  */
 export interface TranslationData {
@@ -27,6 +46,10 @@ export interface TranslationData {
   currentDay: string;
   resetAll: string;
   installApp: string;
+  // Optional: a browser may briefly pair new code with a cached older file
+  celebration?: CelebrationText;
+  // Also omitted in languages whose readers already know Nowruz
+  newcomer?: NewcomerText;
 }
 
 /**
