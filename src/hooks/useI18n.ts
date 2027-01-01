@@ -55,6 +55,7 @@ export interface TranslationData {
   resetAll: string;
   installApp: string;
   // Optional: a browser may briefly pair new code with a cached older file
+  buyCoffee?: string;
   celebration?: CelebrationText;
   links?: LinkText;
   // Also omitted in languages whose readers already know Nowruz

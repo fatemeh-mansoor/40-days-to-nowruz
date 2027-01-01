@@ -223,6 +223,14 @@ export function App() {
               Contribute on GitHub
             </a>
           </p>
+          <a
+            href="https://buymeacoffee.com/fatemehmansoor"
+            className="inline-block mt-4 px-4 py-2 rounded-lg bg-yellow-300 hover:bg-yellow-400 text-gray-900 font-medium transition-colors shadow-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span aria-hidden="true">☕</span> {translations.buyCoffee ?? 'Buy me a coffee'}
+          </a>
         </footer>
       </div>
       

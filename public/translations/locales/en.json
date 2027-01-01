@@ -17,6 +17,7 @@
   "currentDay": "Current Day",
   "resetAll": "Reset All Tasks",
   "installApp": "Install App",
+  "buyCoffee": "Buy me a coffee",
   "celebration": {
     "greeting": "Happy Nowruz! 🌸",
     "dayLabel": "Day {day} of {total}",
